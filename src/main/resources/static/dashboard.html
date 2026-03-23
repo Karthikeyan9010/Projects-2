@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<h2>Dashboard</h2>
+
+<!-- ✅ Messages -->
+<p id="message" style="color:green;"></p>
+<p id="error" style="color:red;"></p>
+
+<!-- ✅ Account Info -->
+<p>Account ID: <span id="accId">-</span></p>
+<p>Balance: ₹<span id="balance">0</span></p>
+
+<button type="button" onclick="createAccount()">Create Account</button>
+
+<h3>Deposit</h3>
+<input id="depositAmount" placeholder="Amount">
+<button type="button" onclick="deposit()">Deposit</button>
+
+<h3>Withdraw</h3>
+<input id="withdrawAmount" placeholder="Amount">
+<button type="button" onclick="withdraw()">Withdraw</button>
+
+<h3>Transaction History</h3>
+<button type="button" onclick="loadTransactions()">Load History</button>
+<ul id="history"></ul>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
